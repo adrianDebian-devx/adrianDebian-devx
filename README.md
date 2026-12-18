@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**adrianDebian-devx/adrianDebian-devx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Data and Artificial Intelligence Engineering** student at **Universidad Politécnica de Querétaro (UPQ)**. 🎓
 
-Here are some ideas to get you started:
+I am a passionate developer and tech enthusiast driven by curiosity, continuous learning, and a strong work ethic. I love building web applications, turning raw data into smart insights, and creating innovative software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently studying **Data & AI Engineering** at UPQ.
+- 💻 Experienced in **Web Development**, **Python**, **Java**, and **C++**.
+- 🦀 Currently diving into **Rust** to explore systems programming and performance.
+- 🌱 Always learning, experimenting, and pushing boundaries to innovate.
+- 🤝 Open to collaborating on exciting web, software, and AI projects!
+
+### 🛠️ Tech Stack & Tools
+
+![Python](https://shields.io)
+![Java](https://shields.io)
+![C++](https://shields.io)
+![Rust](https://shields.io)
+![Web Dev](https://shields.io)
